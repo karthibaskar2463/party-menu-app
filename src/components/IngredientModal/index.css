@@ -1,0 +1,101 @@
+.ingredient-btn {
+    height: 4vh;
+    width: 5vw;
+    color: orangered;
+    font-size: 20px;
+    font-family: "roboto";
+    font-weight: bold;
+    border-width: 0px;
+    background-color: transparent;
+}
+
+.modal-ingredient-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.dish-image {
+    height: 15vh;
+    width: 50vw;
+    margin: 10px;
+}
+
+.heading-removebtn-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 30vw;
+}
+
+.dish-name {
+    color: black;
+    font-size: 25px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+
+.close-btn {
+    height: 5vh;
+    min-width: 7vw;
+    color: orange;
+    font-size: 20px;
+    font-family: "roboto";
+    text-align: center;
+    border-width: 1px;
+    border-radius: 5px;
+    border-color: gray;
+    box-shadow: 30px;
+}
+
+.span-text {
+    color: black;
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+
+.dish-description {
+    color: gray;
+    font-size: 20px;
+    font-family: "Roboto";
+}
+
+.ingredient-heading {
+    color: orange;
+    font-size: 20px;
+    font-family: "Roboto";
+    font-weight: bold;
+}
+
+.ingredient-list-container {
+    min-width: 25vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0px;
+}
+
+.ingredient-items-container {
+    min-width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+}
+
+.ingredient-name {
+    color: black;
+    font-size: 15px;
+    font-family: "roboto";
+}
+
+.ingredient-quantity {
+    color: black;
+    font-size: 15px;
+    font-family: "roboto";
+}

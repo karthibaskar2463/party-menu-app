@@ -1,0 +1,43 @@
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.dish-count-btn-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  position: bottom;
+  width: 50vw;
+}
+
+.total-dish-count {
+  height: 5vh;
+  width: 50%;
+  background-color: bisque;
+  color: black;
+  font-size: 20px;
+  font-family: "roboto";
+  text-align: center;
+  font-weight: bold;
+  padding-top: 10px;
+}
+
+.continue-btn {
+  height: 5vh;
+  width: 15vw;
+  background-color: black;
+  color: #ffffff;
+  font-size: 20px;
+  font-family: "roboto";
+  text-align: center;
+  border-width: 0px;
+  border-radius: 5px;
+}
+

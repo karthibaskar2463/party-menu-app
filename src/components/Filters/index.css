@@ -1,0 +1,122 @@
+.filters-container {
+    min-height: 30vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.user-search-container {
+    height: 6vh;
+    width: 65%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 2px;
+    border-color: lightgrey;
+}
+.search-bar {
+    height: 5vh;
+    width: 90%;
+    border-width: 0px;
+    margin: 10px;
+    color: gray;
+    font-size: 20px;
+    font-family: "Roboto";
+    padding-left: 10px;
+    outline: none;
+    border: none;
+}
+.search-icon {
+    height: 5vh;
+    width: 4vw;
+    margin: 5px;
+}
+
+.category-buttons-container {
+    width: 80vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+.selected-button {
+    height: 5vh;
+    min-width: 8vw;
+    background-color: orange;
+    color: #ffffff;
+    font-size: 15px;
+    font-family: "Roboto";
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+    border-width: 0px;
+}
+
+.unselected-button {
+    height: 5vh;
+    min-width: 8vw;
+    background-color: transparent;
+    color: black;
+    font-size: 15px;
+    font-family: "Roboto";
+    text-align: center;
+    border-radius: 5px;
+    border-width: 1px;
+}
+.category-item {
+    list-style-type: none;
+}
+
+.dish-count-text {
+    color: black;
+    font-size: 20px;
+    font-family: "roboto";
+}
+
+.dishescount-checkboxes-container {
+    min-width: 70vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.checkbox-filter-container {
+    min-width: 20vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.check-box {
+    height: 3vh;
+    width: 3vw;
+}
+
+.label-text {
+    color: red;
+    font-size: 20px;
+    font-family: "roboto";
+    font-weight: 600;
+}
+
+.veg-filter-container {
+    min-width: 10vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.nonveg-filter-container {
+    min-width: 10vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
