@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/party-menu-app/static/css/main.54d5b8b9.css",
+    "main.js": "/party-menu-app/static/js/main.51b5f272.js",
+    "static/js/453.d5a696b0.chunk.js": "/party-menu-app/static/js/453.d5a696b0.chunk.js",
+    "index.html": "/party-menu-app/index.html",
+    "main.54d5b8b9.css.map": "/party-menu-app/static/css/main.54d5b8b9.css.map",
+    "main.51b5f272.js.map": "/party-menu-app/static/js/main.51b5f272.js.map",
+    "453.d5a696b0.chunk.js.map": "/party-menu-app/static/js/453.d5a696b0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54d5b8b9.css",
+    "static/js/main.51b5f272.js"
+  ]
+}
